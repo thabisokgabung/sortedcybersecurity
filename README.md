@@ -28,11 +28,3 @@ Sorted Cybersecurity Ambassadors required an authoritative, high-trust digital p
 | **Forms** | SureForms | Lead generation and contact workflows |
 | **Security** | Wordfence Security | WAF, endpoint firewall, and malware protection |
 | **SEO & Analytics** | SureRank SEO, Site Kit by Google | On-page SEO, Search Console, and traffic telemetry |
-
-## Repository Structure
-
-```text
-├── assets/
-│   └── screenshot.png       # Site preview for documentation
-├── wp-content/              # Custom themes, child theme styles, or mu-plugins (if tracked)
-└── README.md                # Project documentation

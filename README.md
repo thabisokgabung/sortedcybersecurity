@@ -5,8 +5,7 @@
 🔗 **Live Site:** [sortedcyber.co.za](https://sortedcyber.co.za)
 
 ![Sorted Cybersecurity Ambassadors Homepage Preview](./assets/screenshot.png)
-*(Replace `./assets/screenshot.png` with the actual path to your screenshot in the repository)*
-
+*
 ---
 
 ## Overview

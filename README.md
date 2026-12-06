@@ -4,8 +4,7 @@
 
 🔗 **Live Site:** [sortedcyber.co.za](https://sortedcyber.co.za)
 
-![Sorted Cybersecurity Ambassadors Homepage Preview](./assets/screenshot.png)
-*
+https://github.com/thabisokgabung/sortedcybersecurity/blob/main/assets/screenshot.png
 ---
 
 ## Overview

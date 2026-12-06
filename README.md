@@ -1,6 +1,6 @@
 # Sorted Cybersecurity Ambassadors — Corporate Website
 
-A custom WordPress corporate website designed and developed for **Sorted Cybersecurity Ambassadors**, a cybersecurity firm dedicated to helping organizations safeguard their digital infrastructure and build security-first cultures.
+# Connecting Cybersecurity Service Providers With The Right Opportunities
 
 🔗 **Live Site:** [sortedcyber.co.za](https://sortedcyber.co.za)
 

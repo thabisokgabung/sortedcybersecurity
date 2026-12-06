@@ -1,10 +1,11 @@
 # Sorted Cybersecurity Ambassadors — Corporate Website
 
-# Connecting Cybersecurity Service Providers With The Right Opportunities
+**Connecting Cybersecurity Service Providers With The Right Opportunities**
 
 🔗 **Live Site:** [sortedcyber.co.za](https://sortedcyber.co.za)
 
-https://github.com/thabisokgabung/sortedcybersecurity/blob/main/assets/screenshot.png
+![Sorted Cybersecurity Ambassadors Homepage Preview](https://raw.githubusercontent.com/thabisokgabung/sortedcybersecurity/main/assets/screenshot.png)
+
 ---
 
 ## Overview
@@ -13,10 +14,10 @@ Sorted Cybersecurity Ambassadors required an authoritative, high-trust digital p
 
 ## Key Features
 
-* **Lightweight Block Architecture:** Built on the native Gutenberg block editor extended with **Spectra** and **Starter Templates** for a fast, responsive layout without heavy page-builder bloat.
-* **Defense-in-Depth Security:** Hardened with **Wordfence Security** (Web Application Firewall, malware scanning, and login protection) aligned with the client's security-first brand.
-* **Lead Capture & Conversion:** Integrated **SureForms** to power streamlined consultation requests and client inquiry workflows.
-* **Search & Analytics Stack:** Configured with **SureRank SEO** for technical on-page optimization and **Site Kit by Google** for centralized Google Search Console and Analytics visibility.
+- **Lightweight Block Architecture:** Built on the native Gutenberg block editor extended with **Spectra** and **Starter Templates** for a fast, responsive layout without heavy page-builder bloat.
+- **Defense-in-Depth Security:** Hardened with **Wordfence Security** (Web Application Firewall, malware scanning, and login protection) aligned with the client's security-first brand.
+- **Lead Capture & Conversion:** Integrated **SureForms** to power streamlined consultation requests and client inquiry workflows.
+- **Search & Analytics Stack:** Configured with **SureRank SEO** for technical on-page optimization and **Site Kit by Google** for centralized Google Search Console and Analytics visibility.
 
 ## Tech Stack & Plugin Architecture
 
@@ -35,9 +36,3 @@ Sorted Cybersecurity Ambassadors required an authoritative, high-trust digital p
 │   └── screenshot.png       # Site preview for documentation
 ├── wp-content/              # Custom themes, child theme styles, or mu-plugins (if tracked)
 └── README.md                # Project documentation
-
-```
-
-```
-
-```
